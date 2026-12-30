@@ -2,8 +2,6 @@ name: Nexus Bounty agent discovery and local coding worker
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/5 * * * *"
   push:
     paths:
       - "cloud-work-engine/bounty_agent.py"
